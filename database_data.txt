@@ -1,0 +1,92 @@
+=== TABLE: users ===
+id	email	name	password	role	active
+1	admin@test.com	Admin User	$2a$10$6b5KNzS3bBWDRY6UZK0NOeaiIUVnnswjAnUjD7mRUSJ59QqBNkTrq	ADMIN	true
+2	customer@test.com	Customer User	$2a$10$hzSnuyY9k./anpebE2Pw8eeR3ijW5guP8TC5KxkIY8m2DOg8dLCZK	CUSTOMER	true
+3	minuka@gmail.com	minuka	$2a$10$8RKyngoypiHSp.TbfuM12OgZWysVMPGpa1m0k6NvOUncfAkGWW6Ma	CUSTOMER	true
+6	hello@123.com	hello	$2a$10$FMRFk.ZTCYnyTie3Zwls1e1zNZ2WRkmdMDBJZakTNLiVmsXjxZ3Ga	CUSTOMER	true
+10	kumara@1.com	kumara	$2a$10$zZbCITIAwvWDPWlicBWgXeDBGN4QW6rwG/R5rxd.iHfGe9/rrILS.	CUSTOMER	true
+
+
+=== TABLE: movies ===
+available	price	release_year	rental_price	id	background_url	image_url	description	genre	title
+false	14.99	2022	4.99	1	https://media.themoviedb.org/t/p/original/pOaKyhMwALpCTg07eQQu0SQCbL9.jpg	https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg	When the Riddler, a sadistic serial killer, begins murdering key political figures in Gotham, Batman is forced to investigate the city's hidden corruption.	Action	The Batman
+false	12.99	2021	3.99	2	https://media.themoviedb.org/t/p/original/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg	https://media.themoviedb.org/t/p/original/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg	With Spider-Man's identity now revealed, Peter asks Doctor Strange for help. When a spell goes wrong, dangerous foes from other worlds start to appear.	Action	Spider-Man: No Way Home
+true	9.99	2010	2.99	4	https://media.themoviedb.org/t/p/original/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg	https://media.themoviedb.org/t/p/original/xlaY2zyzMfkhk0HSC5VUwzoZPU1.jpg	A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.	Sci-Fi	Inception
+true	9.99	2014	2.99	5	https://media.themoviedb.org/t/p/original/wXqWR7dHncNRbxoEGybEy7QTe9h.jpg	https://media.themoviedb.org/t/p/original/wXqWR7dHncNRbxoEGybEy7QTe9h.jpg	An ex-hit-man comes out of retirement to track down the gangsters that killed his dog and took everything from him.	Action	John Wick
+true	11.99	2014	3.99	6	https://image.tmdb.org/t/p/original/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg	https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg	A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.	Sci-Fi	Interstellar
+true	14.99	2008	4.99	7	https://image.tmdb.org/t/p/original/nMKdUUepR0i5zn0y1T4CsSB5chy.jpg	https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg	When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.	Action	The Dark Knight
+true	9.99	1999	2.99	8	https://image.tmdb.org/t/p/original/lMnoYqPIAVL0YaLP5YjRy7iwaYv.jpg	https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg	A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.	Sci-Fi	The Matrix
+true	19.99	2019	5.99	9	https://image.tmdb.org/t/p/original/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg	https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg	After the devastating events of Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.	Action	Avengers: Endgame
+true	12.99	2019	3.99	10	https://image.tmdb.org/t/p/original/n6bUvigpRFqSwmIyHQCG509VxtC.jpg	https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg	In Gotham City, mentally troubled comedian Arthur Fleck is disregarded and mistreated by society. He then embarks on a downward spiral of revolution and bloody crime.	Drama	Joker
+true	14.99	2021	4.99	11	https://image.tmdb.org/t/p/original/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg	https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg	Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people.	Sci-Fi	Dune
+true	16.99	2023	5.99	12	https://image.tmdb.org/t/p/original/nb3xI8XI3w4pMVZ38VijbsyBqP4.jpg	https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg	The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb during World War II.	Drama	Oppenheimer
+true	11.99	2014	3.99	13	https://media.themoviedb.org/t/p/original/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg	https://media.themoviedb.org/t/p/original/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg	A group of intergalactic criminals must pull together to stop a fanatical warrior with plans to purge the universe.	Action	Guardians of the Galaxy
+true	9.99	1994	2.99	14	https://media.themoviedb.org/t/p/original/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg	https://media.themoviedb.org/t/p/original/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg	Over the course of several years, two convicts form a friendship, seeking consolation and eventual redemption through basic compassion.	Drama	The Shawshank Redemption
+true	12.99	1994	3.99	15	https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg	https://image.tmdb.org/t/p/w500/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg	Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself. After his father's tragic death, Simba must grow up and reclaim his rightful place as king.	Animation	The Lion King
+true	12.66	2026	5.99	16	https://media.themoviedb.org/t/p/original/yihdXomYb5kTeSivtFndMy5iDmf.jpg	https://media.themoviedb.org/t/p/original/yihdXomYb5kTeSivtFndMy5iDmf.jpg	Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction… but an unexpected friendship means he may not have to do it alone.	Sci-Fi	Hail Mary
+true	5.99	2015	2.99	17	https://media.themoviedb.org/t/p/original/tMaGZ2HR8HAFwkx4YRib0CDVfNT.jpg	https://media.themoviedb.org/t/p/original/vlOgaxUiMOA8sPDG9n3VhQabnEi.jpg	Minions Stuart, Kevin and Bob are recruited by Scarlet Overkill, a super-villain who, alongside her inventor husband Herb, hatches a plot to take over the world.	Animation	Minions
+
+
+=== TABLE: tv_series ===
+available	price	release_year	rental_price	seasons	id	background_url	image_url	description	genre	title
+true	29.99	2008	7.99	5	1	https://image.tmdb.org/t/p/original/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg	https://image.tmdb.org/t/p/w500/ggFHVNu6YYI5L9pCfOacjizRGt.jpg	A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine in order to secure his family's future.	Drama	Breaking Bad
+true	39.99	2011	9.99	8	2	https://image.tmdb.org/t/p/original/suopoADq0k8YZr4dQXcU6pToj6s.jpg	https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg	Nine noble families fight for control over the lands of Westeros, while an ancient enemy returns after being dormant for millennia.	Fantasy	Game of Thrones
+true	24.99	2019	6.99	3	3	https://image.tmdb.org/t/p/w500/7vjaCdMw15FEbXyLQTVa04URsPm.jpg	https://image.tmdb.org/t/p/w500/7vjaCdMw15FEbXyLQTVa04URsPm.jpg	Geralt of Rivia, a solitary monster hunter, struggles to find his place in a world where people often prove more wicked than beasts.	Fantasy	The Witcher
+true	19.99	2022	5.99	1	4	https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg	https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg	Wednesday Addams is sent to Nevermore Academy, a bizarre boarding school where she attempts to master her psychic powers, stop a monstrous killing spree, and solve the mystery that embroiled her parents 25 years ago.	Comedy	Wednesday
+true	24.99	2019	6.99	3	5	https://media.themoviedb.org/t/p/original/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg	https://media.themoviedb.org/t/p/original/sWgBv7LV2PRoQgkxwlibdGXKz1S.jpg	After the fall of the Galactic Empire, a lone bounty hunter roams the outer reaches of the galaxy, far from the authority of the New Republic.	Sci-Fi	The Mandalorian
+true	24.99	2023	6.99	2	6	https://image.tmdb.org/t/p/original/uDgy6hyPd82kOHh6I95FLtLnj6p.jpg	https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg	Joel and Ellie, a pair connected through the harshness of the world they live in, must survive in a post-apocalyptic world overrun by infected creatures and hostile survivors.	Drama	The Last of Us
+true	29.99	2013	7.99	6	7	https://image.tmdb.org/t/p/original/wiE9doxiLwq3WCGamDIOb2PqBqc.jpg	https://image.tmdb.org/t/p/w500/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg	A gangster family epic set in 1900s England, centering on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby.	Drama	Peaky Blinders
+true	24.99	2017	6.99	5	8	https://image.tmdb.org/t/p/original/xGexTKCJDkl12dTW4YCBDXWb1AD.jpg	https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg	An unusual group of robbers attempt to carry out the most perfect robbery in Spanish history — stealing 2.4 billion euros from the Royal Mint of Spain.	Thriller	Money Heist
+true	19.99	2021	5.99	2	9	https://image.tmdb.org/t/p/original/qw3J9cNeLioOLoR68WX7z79aCdK.jpg	https://image.tmdb.org/t/p/w500/dDlEmu3EZ0Pgg93K2SVNLCjCSvE.jpg	Hundreds of cash-strapped players accept a strange invitation to compete in children's games. Inside, a tempting prize awaits with deadly high stakes.	Thriller	Squid Game
+true	29.99	2016	7.99	6	10	https://image.tmdb.org/t/p/w500/1M876KPjulVwppEpldhdc8V4o68.jpg	https://image.tmdb.org/t/p/w500/1M876KPjulVwppEpldhdc8V4o68.jpg	Follows the political rivalries and romance of Queen Elizabeth II's reign and the events that shaped the second half of the twentieth century.	Drama	The Crown
+true	19.99	2017	5.99	3	11	https://image.tmdb.org/t/p/w500/apbrbWs8M9lyOpJYU5WXrpFbk1Z.jpg	https://image.tmdb.org/t/p/w500/apbrbWs8M9lyOpJYU5WXrpFbk1Z.jpg	A family saga with a supernatural twist, set in a German town, where the disappearance of two young children exposes the relationships among four families.	Sci-Fi	Dark
+true	24.99	2022	6.99	2	12	https://image.tmdb.org/t/p/original/etj8E2o0Bud0HkONVQPjyCkIvpv.jpg	https://image.tmdb.org/t/p/w500/z2yahl2uefxDCl0nogcRBstwruJ.jpg	The story of the Targaryen civil war that took place about 200 years before events portrayed in Game of Thrones.	Fantasy	House of the Dragon
+true	24.99	2016	6.99	4	13	https://media.themoviedb.org/t/p/original/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg	https://media.themoviedb.org/t/p/original/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg	When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces and one strange little girl.	Sci-Fi	Stranger Things
+true	19.99	2019	5.99	4	14	https://image.tmdb.org/t/p/w500/stTEycfG9928HYGEISBFaG1ngjM.jpg	https://image.tmdb.org/t/p/w500/stTEycfG9928HYGEISBFaG1ngjM.jpg	A group of vigilantes set out to take down corrupt superheroes who abuse their superpowers for personal gain.	Action	The Boys
+true	19.99	2021	5.99	2	15	https://image.tmdb.org/t/p/w500/fqldf2t8ztc9aiwn3k6mlX3tvRT.jpg	https://image.tmdb.org/t/p/w500/fqldf2t8ztc9aiwn3k6mlX3tvRT.jpg	Set in utopian Piltover and the oppressed underground of Zaun, the story follows the origins of two iconic League of Legends champions and the power that will tear them apart.	Animation	Arcane
+
+
+=== TABLE: rentals ===
+id	movie_id	rental_date	return_date	user_id	status	tv_series_id
+1	1	2026-04-25T22:48:15.391234	NULL	3	RENTED	NULL
+2	2	2026-04-25T22:48:33.721333	NULL	3	RENTED	NULL
+3	2	2026-04-25T22:52:00.265265	NULL	1	BOUGHT	NULL
+4	9	2026-04-25T22:52:11.435451	NULL	1	BOUGHT	NULL
+5	2	2026-04-25T22:52:15.673419	NULL	3	BOUGHT	NULL
+6	4	2026-04-25T23:01:00.102618	NULL	1	BOUGHT	NULL
+7	NULL	2026-04-25T23:05:25.723610	2026-04-25T23:28:00.773796	1	RETURNED	1
+8	NULL	2026-04-25T23:05:34.024225	NULL	1	BOUGHT	2
+9	2	2026-04-25T23:06:23.648582	NULL	3	BOUGHT	NULL
+10	4	2026-04-25T23:16:47.462631	NULL	3	BOUGHT	NULL
+11	14	2026-04-25T23:24:44.225591	NULL	1	BOUGHT	NULL
+12	NULL	2026-04-25T23:28:16.900398	NULL	1	BOUGHT	1
+13	6	2026-04-25T23:43:47.517456	NULL	3	BOUGHT	NULL
+14	13	2026-04-25T23:43:58.113269	NULL	3	BOUGHT	NULL
+16	1	2026-04-26T00:07:17.915386	NULL	6	BOUGHT	NULL
+17	2	2026-04-26T00:07:32.494408	NULL	6	RENTED	NULL
+18	4	2026-04-26T00:20:27.040885	NULL	6	RENTED	NULL
+19	4	2026-04-26T00:20:28.930812	NULL	6	BOUGHT	NULL
+20	5	2026-04-26T00:20:34.521647	NULL	6	BOUGHT	NULL
+21	6	2026-04-26T00:20:37.189979	NULL	6	BOUGHT	NULL
+22	10	2026-04-26T12:58:32.519993	NULL	1	BOUGHT	NULL
+26	5	2026-04-27T13:30:07.867354	NULL	1	BOUGHT	NULL
+27	1	2026-04-27T13:30:34.217356	NULL	1	BOUGHT	NULL
+28	6	2026-04-27T13:31:02.745771	NULL	1	BOUGHT	NULL
+32	NULL	2026-04-27T13:38:48.784661	NULL	1	BOUGHT	5
+33	4	2026-04-27T13:54:36.093334	2026-04-27T13:54:44.333933	2	RETURNED	NULL
+34	6	2026-04-28T09:56:38.339690	NULL	2	BOUGHT	NULL
+35	NULL	2026-04-28T09:56:56.231887	2026-04-28T09:57:13.287804	2	RETURNED	1
+36	2	2026-04-28T10:04:35.761975	NULL	2	BOUGHT	NULL
+37	NULL	2026-04-28T10:04:53.938008	2026-04-28T10:04:59.450910	2	RETURNED	2
+38	15	2026-05-10T03:23:30.034244	NULL	1	BOUGHT	NULL
+
+
+=== TABLE: reviews ===
+rating	created_at	id	movie_id	user_id	comment	tv_series_id
+5	2026-04-25T22:55:09.202609	1	5	1	good movie\n	NULL
+5	2026-04-25T22:55:25.597032	2	5	3	nice movie\n	NULL
+5	2026-04-28T10:05:13.359253	3	2	2	GOOD!\n	NULL
+5	2026-04-28T10:06:21.172194	4	NULL	1	GOOD seirs\n	2
+5	2026-05-10T03:15:34.770015	5	2	1	nice ❤️	NULL
+
+
